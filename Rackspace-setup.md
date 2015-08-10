@@ -58,3 +58,6 @@ rbenv global 2.2.2
 # Rails
 
 createdb ofxaddons
+
+
+Some of this stuff was cribbed from http://www.pontikis.net/blog/debian-wheezy-web-server-setup
